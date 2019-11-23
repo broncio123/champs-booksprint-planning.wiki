@@ -1,1 +1,1 @@
-Welcome to the champs-booksprint-planning wiki!
+Things to bear in mind for writers
